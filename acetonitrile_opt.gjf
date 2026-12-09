@@ -1,0 +1,15 @@
+%nprocs=4
+%mem=55GB
+%chk=acetonitrile_opt.chk
+#p BVP86/TZVP opt=tight scf=tight density=current scrf=cpcm 
+
+acetonitrile_opt
+
+0 1  
+C     -0.131839    0.463315    0.066825
+C      0.264479   -0.929444   -0.134056
+N      0.579016   -2.034805   -0.293486
+H     -0.519519    0.894808   -0.860774
+H     -0.912739    0.539151    0.829300
+H      0.720602    1.066974    0.392191
+
