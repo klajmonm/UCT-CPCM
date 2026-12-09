@@ -75,9 +75,8 @@ When using `UCT-CPCM`, please cite this repository:
   author    = {Klajmon, Martin},
   title     = {UCT-CPCM Database of Sigma-Profiles},
   year      = {2026},
-  version   = {1.0.0},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.XXXXXXX},
+  doi       = {10.5281/zenodo.25014993},
   url       = {https://github.com/klajmonm/UCT-CPCM}
 }
 ```
