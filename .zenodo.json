@@ -1,0 +1,16 @@
+{
+  "title": "UCT-CPCM Database of Sigma-Profiles",
+  "upload_type": "dataset",
+  "description": "UCT-CPCM is a database of sigma-profiles for the COSMO-SAC framework and their corresponding molecular geometries, developed at the University of Chemistry and Technology, Prague. It provides a unified source of profiles used in various studies. Calculation procedures and exceptions are described in the repository.",
+  "creators": [
+    {
+      "name": "Klajmon, Martin"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "COSMO-SAC",
+    "sigma-profile",
+    "CPCM"
+  ]
+}

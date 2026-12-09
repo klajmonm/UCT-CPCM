@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this database, please cite it."
+type: dataset
+title: "UCT-CPCM Database of Sigma-Profiles"
+authors:
+  - family-names: Klajmon
+    given-names: Martin
+license: CC-BY-4.0
+repository: "https://github.com/klajmonm/UCT-CPCM"
