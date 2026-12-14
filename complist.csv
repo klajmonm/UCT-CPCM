@@ -5,7 +5,7 @@ id,name,alias,cas,smiles,notes
 1-aminopiperidine,1-Aminopiperidine,AmiPip,2213-43-6,NN1CCCCC1,
 1-buoh,1-Butanol,BuOH,71-36-3,CCCCO,
 1-hexoh,1-Hexanol,HexOH,111-27-3,CCCCCCO,
-1-methoxy-2-propanol,1-Methoxy-2-propanol,Dowanol,107-98-2,CC(COC)O,conformer w/o intra-HB
+1-methoxy-2-propanol,1-Methoxy-2-propanol,Dowanol-PM,107-98-2,CC(COC)O,conformer w/o intra-HB
 1-methyl-2-piperidineethanol,1-Methyl-2-piperidineethanol,MePipEtOH,533-15-3,CN1CCCCC1CCO,
 1-methylimidazole,1-Methylimidazole,MeIm,616-47-7,Cn1ccnc1,
 1-methylpiperazine,1-Methylpiperazine,MePz,109-01-3,CN1CCNCC1,
